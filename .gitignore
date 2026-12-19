@@ -1,0 +1,9 @@
+# Identifiants de la base de données (ne jamais versionner)
+config.local.php
+
+# Divers
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/

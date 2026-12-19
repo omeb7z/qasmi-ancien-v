@@ -1,0 +1,10 @@
+# ============================================
+# Redirection interne: accès direct via la racine
+# le client visite juste qasmikribaa.site.je
+# ============================================
+RewriteEngine On
+
+RewriteRule ^$ public/index.php [L]
+RewriteRule ^produit\.php$ public/produit.php [L]
+RewriteRule ^traiter_commande\.php$ public/traiter_commande.php [L]
+RewriteRule ^admin/?$ admin/login.php [L]
